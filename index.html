@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap test</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .Height-270 {
+        height: 270px;
+      }
+      .Height-200 {
+        height: 100px;
+      }
+      .Height-100 {
+        height: 50px;
+      }
+      .Height-135 {
+        height: 135px;
+      }
+      .box {
+        height: 100px;
+        width: 100px;
+        /* background-color: rgb(0, 21, 39); */
+      }
+      .bg-Nura {
+        background-color: rgb(230, 255, 39);
+      }
+      .bg-magenta {
+        background-color: rgb(122, 6, 167);
+      }
+      .bg-maga {
+        background-color: brown;
+      }
+      .H-50 {
+        height: 100%;
+      }
+      .hei-33 {
+        height: 33%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <div class="box bg-success bg-gradient">123</div> -->
+    <div class="col Height-200 bg-primary d-flex border border-dark">
+      <div class="col-4 bg-warning Height-200 border border-dark"></div>
+      <div class="col-4 bg-warning Height-100 border border-dark d-flex">
+        <div class="col-6 bg-Nura border border-dark Height-100"></div>
+        <div class="col-6 bg-Nura border border-dark Height-100"></div>
+      </div>
+      <div class="col-4 bg-warning Height-200 border border-dark"></div>
+    </div>
+    <div class="d-flex col Height-270">
+      <div class="bg-info col-3 border border-dark d-flex justify-content-end">
+        <div class="h-100 col d-flex flex-column">
+          <div class="bg-maga border border-dark flex-fill"></div>
+          <div class="bg-maga border border-dark flex-fill"></div>
+          <div class="bg-maga border border-dark flex-fill"></div>
+        </div>
+        <div class="Height-270 col-5 bg-danger-subtle"></div>
+      </div>
+      <div class="bg-danger-subtle col-6 border border-dark">
+        <div class="d-flex h-50">
+          <div class="bg-magenta col-4 border border-dark"></div>
+          <div class="bg-magenta col-8 border border-dark"></div>
+        </div>
+        <div class="d-flex h-50">
+          <div class="bg-magenta col-8 border border-dark">
+            <div class="d-flex h-100">
+              <div class="bg-danger col-4 h-100 border border-dark"></div>
+              <div class="bg-danger col-4 h-100 border border-dark"></div>
+              <div class="bg-danger col-4 h-100 border border-dark"></div>
+            </div>
+          </div>
+          <div class="bg-magenta col-4 border border-dark"></div>
+        </div>
+      </div>
+      <div
+        class="bg-info col-3 border border-dark d-flex justify-content-start"
+      >
+        <div class="Height-270 col-5 bg-danger-subtle"></div>
+      </div>
+    </div>
+  </body>
+</html>
